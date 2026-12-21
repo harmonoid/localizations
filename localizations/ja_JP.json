@@ -250,7 +250,7 @@
   "RESET_PITCH": "ピッチを初期化",
   "RESET_SPEED": "速さを初期化",
   "RESTART_TO_UPDATE": "再起動して更新",
-  "RESTART_TO_UPDATE_TOOLTIP": "\"VERSION\" をインストールしました",
+  "RESTART_TO_UPDATE_TOOLTIP": "\"VERSION\" がインストールされています",
   "RESTORE": "復元",
   "RESTORE_DEFAULTS": "初期値に復元",
   "RESULTS_FOR_QUERY": "\"\"QUERY\"\" の検索結果",
@@ -346,7 +346,7 @@
   "VALUE": "値",
   "VOLUME_BOOST": "音量ブースト",
   "WARNING": "警告",
-  "WELCOME_TO_LATEST_VERSION": "最新バージョンへようこそ",
+  "WELCOME_TO_LATEST_VERSION": "最新版へようこそ",
   "X": "X",
   "YEAR": "年",
   "YES": "はい"

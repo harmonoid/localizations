@@ -338,7 +338,7 @@
   "UNMUTE": "取消静音",
   "UNSELECT": "取消选择",
   "UPDATE_AVAILABLE": "有可用更新",
-  "UPDATE_AVAILABLE_TOOLTIP": "\"VERSION\" 可用",
+  "UPDATE_AVAILABLE_TOOLTIP": "有可用更新 \"VERSION\"",
   "URL": "URL",
   "USER_TOKEN": "用户令牌",
   "USE_COLOR_PALETTE": "使用歌曲封面主题色",

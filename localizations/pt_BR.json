@@ -250,7 +250,7 @@
   "RESET_PITCH": "Redefinir tom",
   "RESET_SPEED": "Redefinir velocidade",
   "RESTART_TO_UPDATE": "Reiniciar para atualizar",
-  "RESTART_TO_UPDATE_TOOLTIP": "\"VERSION\" foi instalada",
+  "RESTART_TO_UPDATE_TOOLTIP": "\"VERSION\" está instalado",
   "RESTORE": "Restaurar",
   "RESTORE_DEFAULTS": "Restaurar padrões",
   "RESULTS_FOR_QUERY": "Resultados para \"\"QUERY\"\"",
@@ -346,7 +346,7 @@
   "VALUE": "Valor",
   "VOLUME_BOOST": "Amplificar volume",
   "WARNING": "Aviso",
-  "WELCOME_TO_LATEST_VERSION": "Boas-vindas à versão mais recente",
+  "WELCOME_TO_LATEST_VERSION": "Bem-vindo à versão mais recente",
   "X": "X",
   "YEAR": "Ano",
   "YES": "Sim"
